@@ -9,3 +9,7 @@ server/node_modules/
 dist/
 build/
 *.log
+
+# Uploaded resume files
+server/uploads/
+
